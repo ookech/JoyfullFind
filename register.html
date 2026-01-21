@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+</head>
+<link rel="stylesheet" href="css/register.css">
+
+<body>
+   
+    <!---forms,used when keying in data -->
+<form action="">
+
+     <h1>Create An Account</h1>
+<label for="Firstname">First Name</label>
+<!---placeholder used to display an artifcial text before data is keyed into a form-->
+<input type="text" placeholder="Enter Name" id="Firstname" required>
+<br><br>
+
+<label for="SurName">SurName</label>
+<input type="text" placeholder="Enter Surnmae" id="SurName" required>
+<br><br>
+
+<label for="Email Address">Email</label>
+<input type="email" placeholder="tml@gmail.com" required>
+<br><br>
+
+<label for="Password"> Enter PSW</label>
+<input type="password" placeholder="********" required>
+<br><br>
+
+<label for="phone">Contact Number</label>
+<input type="tel" placeholder="+254 **********">
+<br><br>
+
+<label for="Year Of birth">YOB</label>
+<input type="date" id="Year Of birth" required>
+<BR></BR>
+
+<label for="date and time">DATE and Time</label>
+<input type="datetime-local" id="data and time">
+<br><br>
+
+
+<label for="Upload CV">Upload CV</label>
+<input type="file" id="Upload CV" required>
+<br><br>
+
+<label for="YOS">Year Of Study</label>
+
+<!-----DROPDOWN-->
+<select name="" id="">
+
+    <option value="" disabled>---choose one--</option>
+<option value="">1st year</option>
+<option value="">2nd year</option>
+<option value="">3rd year</option>
+<option value="">4th year</option>
+
+</select>
+
+<br><br><br>
+
+<!----radio button is used when seleting one option-->
+<!---name[ atribute]used to select an individual option whithout multyseltion-->
+<p>Choose your Favourite football team</p>
+
+<input type="radio" id="Manchester United" name="team">
+<label for="">Manchester United</label>
+
+<br>
+<input type="radio" id="Chelsea" name="team">
+<label for="">Chelsea</label>
+<br>
+
+<input type="radio" id="Crystal Palace" name="team">
+<label for="">Crysatl Palace</label>
+
+
+<!----checkbox-->
+<p>Choose web programming languages</p>
+
+<input type="checkbox" id="HP" name="PHP">
+<label for="PHP">PHP</label>
+<br><br>
+
+
+<input type="checkbox" id="HTML" name="HTML">
+<label for="HTML">HTML</label>
+<br><br>
+
+
+<input type="checkbox" id="Swift" name="Swift">
+<label for="Swift">Swift</label>
+
+<br><br>
+
+
+<input type="checkbox" id="Python" name="Python">
+<label for="Python">Python</label>
+<br><br>
+
+<label for="message">Message</label>
+<textarea name="" id="" cols="90" rows="10" placeholder="type here"></textarea>
+
+<br><br><br>
+
+<button type="submit">Register</button>
+
+
+</form>
+
+
+
+
+
+</body>
+</html>
